@@ -19,20 +19,8 @@ export default function SignupForm() {
 
   return (
     <form onSubmit={onSubmit}>
-      <label>Full name<input name="name" required /></label>
-      <label>Work email<input name="email" type="email" required /></label>
+      <label>Email<input name="email" type="email" required /></label>
       <label>Password<input name="password" type="password" required /></label>
-      <label>Company<input name="company" required /></label>
-      <label>Phone<input name="phone" type="tel" required /></label>
-      <label>
-        Team size
-        <select name="team" required defaultValue="">
-          <option value="" disabled>Choose…</option>
-          <option>1–10</option>
-          <option>11–50</option>
-          <option>51+</option>
-        </select>
-      </label>
       <button type="submit">Create account</button>
     </form>
   );
