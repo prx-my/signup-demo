@@ -1,0 +1,7 @@
+{
+  "name": "opencode",
+  "private": true,
+  "scripts": {
+    "dev": "node serve.mjs"
+  }
+}
