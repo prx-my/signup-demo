@@ -10,3 +10,5 @@ The repository root runs the signup page used as a target for Twig changes and A
 4. Sign in and connect GitHub from Twig to test publishing a preview branch. Live preview URLs depend on the signup page's hosting provider. Use the test Flagsmith and WhatsApp settings to exercise those connections.
 
 Twig and the signup page can run together by starting the signup page with `pnpm dev --port 3005` from the repository root.
+
+The root build ignores `twig/`: `tsconfig.json` excludes it, so `pnpm build` and the Vercel deploy only type-check the signup page. Keep that exclude when editing `tsconfig.json`.
